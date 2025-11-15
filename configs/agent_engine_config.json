@@ -1,0 +1,11 @@
+{
+  "agent_name": "smart-study-mate-agent",
+  "description": "Sample Agent Engine configuration placeholder for deployment.",
+  "runtime": "python3.11",
+  "entrypoint": "main.py",
+  "tools": [
+    "ocr",
+    "llm",
+    "quiz-generator"
+  ]
+}
